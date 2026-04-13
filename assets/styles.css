@@ -1,0 +1,53 @@
+main{
+    background-color: rgb(11, 6, 0);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.info__seccion{
+    margin: 25px;
+    padding: 15px;
+    background-color: whitesmoke;
+    width: 85vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 15px;
+}
+
+#carouselExampleFade{
+    width: 75vw;
+    margin: 15px auto;
+}
+
+#carouselExampleFade img{
+    height: 600px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+.info__content{
+    margin: 10px 25px;
+    text-align: justify;
+    display: flex;
+}
+
+footer{
+    border-top: 3px solid gray;
+    background-color: rgb(11, 6, 0);
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+footer a{
+    text-decoration: none;
+    color: white;
+}
+
+footer p{
+    color: white;
+}
